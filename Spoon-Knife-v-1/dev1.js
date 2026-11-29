@@ -1,4 +1,4 @@
-const greeting = "Bonjour by youssef from dev branch ";
+const greeting = "Hello, world! from dev branch ";
 const lang = "fr";
 
 function hello() {
