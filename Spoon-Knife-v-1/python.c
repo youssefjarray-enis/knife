@@ -1,1 +1,6 @@
-//please write some codes youssef frikha
+#include <stdio.h>
+
+int main() {
+    printf("Hello World\n");
+    return 0;
+}
